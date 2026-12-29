@@ -1,0 +1,9 @@
+# Terraform: downloaded plugins, state and private values
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+
+# Editor
+.idea/
