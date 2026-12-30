@@ -7,3 +7,10 @@
 
 # Editor
 .idea/
+
+# Lambda packages, built by Terraform
+build/
+
+# Personal notes
+NOTES.md
+aws-tasks.txt
